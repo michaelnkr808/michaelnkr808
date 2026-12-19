@@ -23,6 +23,7 @@ SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, A
 W, H = 840, 196
 WEEKS = 52
 TOP_REPOS = 5
+HIDDEN_REPOS = {"visage", "cruzhacks-26"}
 
 # Colors follow GitHub's own palette so the card sits naturally on the page.
 # banner.py imports these too.
@@ -116,6 +117,7 @@ def fetch(login, token):
     # Repos with the most commits over the last 12 months, and the latest day with a commit in each.
     rows = gql(token, TOP_REPOS_QUERY, login=login)["user"]["contributionsCollection"]["commitContributionsByRepository"]
     rows = [r for r in rows if r["repository"]["nameWithOwner"].lower() != f"{login}/{login}".lower()]  # skip this profile repo
+    rows = [r for r in rows if r["repository"]["name"].lower() not in HIDDEN_REPOS]
     top = sorted(rows, key=lambda r: -r["contributions"]["totalCount"])[:TOP_REPOS]
     top = [{"name": r["repository"]["name"],
             "lang": r["repository"]["primaryLanguage"],
