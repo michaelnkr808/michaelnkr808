@@ -39,9 +39,9 @@ Computer vision lab at UCSC, January 2026 to present. I'm exploring world models
 
 ## Projects
 
-**[AGNI-Network](https://github.com/beong789/AGNI-Network)**: Wildfire risk map for California built from NASA FIRMS, NWS, and US Drought Monitor data, with a LangGraph chat agent for questions. I was the main contributor on a team of five. Python, FastAPI, LangChain, LangGraph, Gemini, Docker.
+**[Arbor](https://github.com/michaelnkr808/arbor)**: A terminal desk for running several Claude Code agents at once. It keeps every agent in one list, puts the ones waiting on you at the top, and opens any of them beside the list with one key. Each agent stays a normal `claude` session in its own tmux session, so they keep working when Arbor is closed. Go, Bubble Tea, tmux.
 
-**[Visage](https://github.com/michaelnkr808/visage)**: Face-recognition memory assistant for MentraOS smart glasses. It remembers who you've met and what you talked about. InsightFace for face embeddings, Gemini for pulling names and context from conversations, FastAPI, PostgreSQL/pgvector, Bun and the MentraOS SDK.
+**[AGNI-Network](https://github.com/beong789/AGNI-Network)**: Wildfire risk map for California built from NASA FIRMS, NWS, and US Drought Monitor data, with a LangGraph chat agent for questions. I was the main contributor on a team of five. Python, FastAPI, LangChain, LangGraph, Gemini, Docker.
 
 ## Awards
 
